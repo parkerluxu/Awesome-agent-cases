@@ -71,6 +71,7 @@ Published cases are synchronized as concise Markdown summaries for discovery, ci
 <!-- DAILY_BRIEFS_START -->
 | Date | Brief |
 |---|---|
+| 2026-12-01 | [AI News Digest](daily_news/2026/12/2026-12-01-ai-news-digest.md) |
 | 2026-11-30 | [AI News Digest](daily_news/2026/11/2026-11-30-ai-news-digest.md) |
 | 2026-11-27 | [AI News Digest](daily_news/2026/11/2026-11-27-ai-news-digest.md) |
 | 2026-11-26 | [AI News Digest](daily_news/2026/11/2026-11-26-ai-news-digest.md) |
