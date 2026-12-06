@@ -8,7 +8,7 @@
 
 本节分为两类：`教程 / 案例 26 条` 和 `项目 / 论文 30 条`。每条资料包含名称、类型、简要说明和原链接，便于快速判断是否值得深入阅读。
 
-### 教程 / 案例 26 条
+### 教程 / 案例 27 条
 
 | # | 名称 | 类型 | 用途/摘要 | 链接 |
 |---:|---|---|---|---|
@@ -38,6 +38,7 @@
 | 24 | Remotion docs | 官方教程 | Remotion 官方文档，阐述如何用 React 组件编程生成视频，为构建自动化视频渲染流水线提供完整技术参考。 | https://www.remotion.dev/docs/ |
 | 25 | Shotstack API docs | 官方教程 | Shotstack API 开发指南，提供云端视频编辑的接口说明，适合构建可编程的视频合成与渲染服务。 | https://shotstack.io/docs/guide/ |
 | 26 | Creatomate docs | 官方教程 | Creatomate 官方文档，展示如何通过 API 和模板自动化生成视频，便于快速集成动态视频生成功能到应用中。 | https://creatomate.com/docs |
+| 27 | Giky API 产品视频预报价 | 教程 | 提交生成前，用公开模型目录校验产品视频草案的参数并计算预估金额。Python 示例不上传素材，也不提交付费任务。 | https://github.com/agentskills/agentskills/discussions/700 |
 
 ### 项目 / 论文 30 条
 
