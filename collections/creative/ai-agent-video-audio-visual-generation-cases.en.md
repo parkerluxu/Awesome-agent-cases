@@ -8,7 +8,7 @@ This is an AI Agent resource index for developers, creators, and researchers, co
 
 This section is divided into two categories: `26 Tutorials / Cases` and `30 Projects / Papers`. Each entry includes a name, type, brief description, and original link for quick assessment of whether it's worth in-depth reading.
 
-### 26 Tutorials / Cases
+### 27 Tutorials / Cases
 
 | # | Name | Type | Purpose/Summary | Link |
 |---:|---|---|---|---|
@@ -38,6 +38,7 @@ This section is divided into two categories: `26 Tutorials / Cases` and `30 Proj
 | 24 | Remotion docs | Official Tutorial | Remotion official documentation, explaining how to programmatically generate videos using React components, providing a complete technical reference for building automated video rendering pipelines. | https://www.remotion.dev/docs/ |
 | 25 | Shotstack API docs | Official Tutorial | Shotstack API development guide, providing interface documentation for cloud-based video editing, suitable for building programmable video compositing and rendering services. | https://shotstack.io/docs/guide/ |
 | 26 | Creatomate docs | Official Tutorial | Creatomate official documentation, demonstrating how to automate video generation via API and templates, facilitating the rapid integration of dynamic video generation features into applications. | https://creatomate.com/docs |
+| 27 | Giky API quote-only video planning | Tutorial | Check a draft product video against a public model catalog before asking for approval. The Python example validates the parameters and estimates the price without submitting media or a paid job. | https://github.com/agentskills/agentskills/discussions/700 |
 
 ### 30 Projects / Papers
 
