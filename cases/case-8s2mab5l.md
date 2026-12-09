@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-8s2mab5l"
 category: "电子信息与硬件"
 difficulty: "BEGINNER"
 author: "acs-admin"
-updated_at: "2026-09-12T15:25:47.561Z"
+updated_at: "2026-12-08T07:07:53.040Z"
 tags: []
 ---
 
@@ -43,7 +43,7 @@ tags: []
 | 工具与技术栈 | GitHub, README, Release, 官方文档, LLM 研究档案 |
 | 标签 | - |
 | 案例 ID | `case-8s2mab5l` |
-| 最后更新 | 2026-09-12 |
+| 最后更新 | 2026-12-08 |
 
 ## 关联资源
 
