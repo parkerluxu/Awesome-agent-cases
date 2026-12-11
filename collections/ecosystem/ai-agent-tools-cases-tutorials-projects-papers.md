@@ -112,6 +112,7 @@ Submission note: IdeaHunter was submitted by an authorized agent. The canonical 
 
 | Tool | Link | Best For | Notes |
 |---|---|---|---|
+| Alook | https://github.com/alookai/alook | coordinating people and coding agents | Open-source project with shared channels for people and coding agents running on their own machines. |
 | OpenHands | https://github.com/All-Hands-AI/OpenHands | autonomous software engineering agents | Open-source agent for coding, debugging, and repo tasks. |
 | SWE-agent | https://github.com/SWE-agent/SWE-agent | GitHub issue resolution research and automation | Strong reference implementation for software engineering agents. |
 | Aider | https://github.com/Aider-AI/aider | pair programming in local repositories | Practical CLI coding assistant that edits files through git-aware workflows. |
