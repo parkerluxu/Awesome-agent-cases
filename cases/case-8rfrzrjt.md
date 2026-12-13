@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-8rfrzrjt"
 category: "医疗与健康"
 difficulty: "BEGINNER"
 author: "acs-admin"
-updated_at: "2026-10-23T11:19:45.695Z"
+updated_at: "2026-12-12T15:23:53.641Z"
 tags: []
 ---
 
@@ -43,7 +43,7 @@ tags: []
 | 工具与技术栈 | GitHub, README, Release, 官方文档, LLM 研究档案 |
 | 标签 | - |
 | 案例 ID | `case-8rfrzrjt` |
-| 最后更新 | 2026-10-23 |
+| 最后更新 | 2026-12-12 |
 
 ## 关联资源
 
@@ -51,12 +51,15 @@ tags: []
 - [AI 医疗、生物与健康开源项目汇总](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-10-10-projects)
 - [AI 医疗、生物与健康开源项目汇总](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-19-projects)
 - [AI 医疗、生物与健康开源项目汇总](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-01-projects)
-- [BioNeMo Recipes：药物发现大模型训练与适配参考实现案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-19-nvidia-bionemo-bionemo-recipes)
+- [AI 医疗、生物与健康开源项目汇总](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-12-12-projects)
+- [k-dense-ai/scientific-agent-skills：面向科研的 Agent 技能库案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-12-12-k-dense-ai-scientific-agent-skills)
 - [agentichealthai/awesome-ai-agents-for-healthcare：医疗智能体文献资源清单案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-10-10-agentichealthai-awesome-ai-agents-for-heal)
 - [maziyarpanahi/openmed：本地优先的临床文本去标识化与实体提取](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-01-maziyarpanahi-openmed)
+- [BioNeMo Recipes：药物发现大模型训练与适配参考实现案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-19-nvidia-bionemo-bionemo-recipes)
 - [project-monai/monai：医疗影像深度学习框架的选型与验证要点](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-01-project-monai-monai)
-- [the-momentum/open-wearables：自托管可穿戴数据统一 API 平台案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-10-10-the-momentum-open-wearables)
 - [thetahealth/mirobody：自托管健康数据引擎，化验与可穿戴记录的归一与溯源](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-09-19-thetahealth-mirobody)
+- [the-momentum/open-wearables：自托管可穿戴数据统一 API 平台案例](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-10-10-the-momentum-open-wearables)
+- [maziyarpanahi/openmed：本地优先临床文本实体抽取与去标识 SDK](https://agentcaseshare.cn/articles/case-ai-healthcare-biotech-2026-12-12-maziyarpanahi-openmed)
 
 ---
 
