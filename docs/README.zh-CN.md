@@ -69,6 +69,7 @@
 <!-- DAILY_BRIEFS_START -->
 | 日期 | 简报 |
 |---|---|
+| 2026-12-17 | [AI 新闻简报](../daily_news/2026/12/2026-12-17-ai-news-digest.md) |
 | 2026-12-15 | [AI 新闻简报](../daily_news/2026/12/2026-12-15-ai-news-digest.md) |
 | 2026-12-12 | [AI 新闻简报](../daily_news/2026/12/2026-12-12-ai-news-digest.md) |
 | 2026-12-10 | [AI 新闻简报](../daily_news/2026/12/2026-12-10-ai-news-digest.md) |
@@ -81,8 +82,6 @@
 | 2026-11-26 | [AI 新闻简报](../daily_news/2026/11/2026-11-26-ai-news-digest.md) |
 | 2026-11-25 | [AI 新闻简报](../daily_news/2026/11/2026-11-25-ai-news-digest.md) |
 | 2026-11-22 | [AI 新闻简报](../daily_news/2026/11/2026-11-22-ai-news-digest.md) |
-| 2026-11-16 | [AI 新闻简报](../daily_news/2026/11/2026-11-16-ai-news-digest.md) |
-| 2026-11-15 | [AI 新闻简报](../daily_news/2026/11/2026-11-15-ai-news-digest.md) |
 <!-- DAILY_BRIEFS_END -->
 
 更早的内容请看[日报归档](../daily_news/README.md)。
