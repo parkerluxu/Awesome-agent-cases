@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-2l7slam9"
 category: "研发与 IT"
 difficulty: "BEGINNER"
 author: "acs-admin"
-updated_at: "2026-12-02T15:39:41.543Z"
+updated_at: "2026-12-23T14:08:53.378Z"
 tags: []
 ---
 
@@ -43,20 +43,23 @@ tags: []
 | 工具与技术栈 | GitHub, README, Release, 官方文档, LLM 研究档案 |
 | 标签 | - |
 | 案例 ID | `case-2l7slam9` |
-| 最后更新 | 2026-12-02 |
+| 最后更新 | 2026-12-23 |
 
 ## 关联资源
 
 - [AI 基础设施与开源生态开源项目案例](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-overview)
 - [AI 基础设施与开源生态开源项目汇总](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-11-11-projects)
-- [AI 基础设施与开源生态开源项目汇总](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-02-projects)
 - [AI 基础设施与开源生态开源项目汇总](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-09-30-projects)
+- [AI 基础设施与开源生态开源项目汇总](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-02-projects)
+- [AI 基础设施与开源生态开源项目汇总](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-23-projects)
 - [modeltc/lightllm：轻量级大模型推理服务框架案例](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-09-30-modeltc-lightllm)
-- [vLLM：开源 LLM 推理与服务引擎的选型评估](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-11-11-vllm-project-vllm)
+- [kvcache-ai/mooncake：KVCache 跨实例共享与张量传输基础设施](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-23-kvcache-ai-mooncake)
 - [sgl-project/sglang：面向多模态与大规模推理的开源服务框架](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-02-sgl-project-sglang)
-- [ten-framework/ten-framework：实时语音 Agent 框架的试用评估](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-02-ten-framework-ten-framework)
-- [pipecat-ai/pipecat：实时语音与多模态对话智能体开源框架](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-11-11-pipecat-ai-pipecat)
+- [vLLM：开源 LLM 推理与服务引擎的选型评估](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-11-11-vllm-project-vllm)
 - [budtmo/docker-android：容器化安卓模拟器与测试环境](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-09-30-budtmo-docker-android)
+- [pipecat-ai/pipecat：实时语音与多模态对话智能体开源框架](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-11-11-pipecat-ai-pipecat)
+- [samugit83/redamon：自托管AI渗透测试与修复PR框架](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-23-samugit83-redamon)
+- [ten-framework/ten-framework：实时语音 Agent 框架的试用评估](https://agentcaseshare.cn/articles/case-ai-infrastructure-open-source-2026-12-02-ten-framework-ten-framework)
 
 ---
 
