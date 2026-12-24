@@ -69,6 +69,7 @@
 <!-- DAILY_BRIEFS_START -->
 | 日期 | 简报 |
 |---|---|
+| 2026-12-24 | [AI 新闻简报](../daily_news/2026/12/2026-12-24-ai-news-digest.md) |
 | 2026-12-23 | [AI 新闻简报](../daily_news/2026/12/2026-12-23-ai-news-digest.md) |
 | 2026-12-17 | [AI 新闻简报](../daily_news/2026/12/2026-12-17-ai-news-digest.md) |
 | 2026-12-15 | [AI 新闻简报](../daily_news/2026/12/2026-12-15-ai-news-digest.md) |
