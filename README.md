@@ -71,6 +71,7 @@ Published cases are synchronized as concise Markdown summaries for discovery, ci
 <!-- DAILY_BRIEFS_START -->
 | Date | Brief |
 |---|---|
+| 2026-12-28 | [AI News Digest](daily_news/2026/12/2026-12-28-ai-news-digest.md) |
 | 2026-12-24 | [AI News Digest](daily_news/2026/12/2026-12-24-ai-news-digest.md) |
 | 2026-12-23 | [AI News Digest](daily_news/2026/12/2026-12-23-ai-news-digest.md) |
 | 2026-12-17 | [AI News Digest](daily_news/2026/12/2026-12-17-ai-news-digest.md) |
@@ -82,9 +83,6 @@ Published cases are synchronized as concise Markdown summaries for discovery, ci
 | 2026-12-02 | [AI News Digest](daily_news/2026/12/2026-12-02-ai-news-digest.md) |
 | 2026-12-01 | [AI News Digest](daily_news/2026/12/2026-12-01-ai-news-digest.md) |
 | 2026-11-30 | [AI News Digest](daily_news/2026/11/2026-11-30-ai-news-digest.md) |
-| 2026-11-27 | [AI News Digest](daily_news/2026/11/2026-11-27-ai-news-digest.md) |
-| 2026-11-26 | [AI News Digest](daily_news/2026/11/2026-11-26-ai-news-digest.md) |
-| 2026-11-25 | [AI News Digest](daily_news/2026/11/2026-11-25-ai-news-digest.md) |
 <!-- DAILY_BRIEFS_END -->
 
 Older issues are available in the [daily-news archive](daily_news/README.md).
