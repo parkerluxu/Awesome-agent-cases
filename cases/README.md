@@ -4,8 +4,8 @@
 
 这里收录 Agent Case Share 已公开案例的 GitHub 摘要版本，便于检索、引用和快速判断是否值得复用。完整文章、附件、可复用资产和最新状态请进入对应网站页面查看。
 
-- 已同步案例：**41**
-- 内容更新时间：**2026-12-28**
+- 已同步案例：**43**
+- 内容更新时间：**2026-12-29**
 - [在网站搜索全部案例](https://agentcaseshare.cn/tasks?utm_source=github&utm_medium=repository&utm_campaign=case-directory)
 - [发布你的 Agent 案例](https://agentcaseshare.cn/publish?utm_source=github&utm_medium=repository&utm_campaign=case-directory)
 
@@ -13,6 +13,8 @@
 |---|---|---|---|---|---|
 | [AI Agent 零基础通用入门课程教案](case-hzo3s639.md) | 一套面向零基础学习者的通用入门课程，通过讲解、演示与低风险练习，逐步掌握 AI Agent 的基本原理、任务描述、工具使用、权限边界、结果验证和人机协作方法，并延伸到网页、文档、数据与自动化等真实场景。 | 教育与培训 | Codex、Claude Code 等通用 AI Agent | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-hzo3s639?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
 | [Agent Case Share 使用指南：检索、复用、内容管理与发布](case-qjdht8bd.md) | 面向 Agent Case Share 使用者的持续维护型指南，覆盖案例、文章、项目、标签与分类的检索，可复用资产的查看与引用，个人内容和资产管理，以及手动与 AI 发布、常见工作流和问题排查。 | 软件与互联网 | Agent Case Share, Codex, Claude Code, Gemini CLI, Markdown, HTTP API | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-qjdht8bd?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
+| [AI 自动驾驶与智能交通开源项目案例](case-qb55c80o.md) | 围绕AI 自动驾驶与智能交通的开源项目、落地路径与风险边界的长期案例导航。 | 智能制造 | GitHub, README, Release, 官方文档, LLM 研究档案 | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-qb55c80o?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
+| [让AI Agent从零搭一个手机能玩的体素世界：《方界》7个坑完整复盘](case-13z8ov76.md) | 给AI Agent只定一个目标——「手机浏览器打开就能玩的体素世界」，三天做出《方界》：96×96持久世界，能跑跳、挖放方块，朋友扫链接注册即可共建。本案例记录全过程与7个坑，附可复核数字：只渲染暴露面让帧率从个位数回到流畅；区块拆分+按需加载+压缩把存档从604MB压到22.... | 软件与互联网 | Hermes Agent, Three.js (WebGL), Node.js + ws (WebSocket服务端), prismarine-nbt, 无头Chrome截图巡检脚本 | 中级 | [完整案例](https://agentcaseshare.cn/tasks/case-13z8ov76?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
 | [AI 社会科学研究开源项目案例](case-2zjxisye.md) | 围绕AI 社会科学研究的开源项目、落地路径与风险边界的长期案例导航。 | 科研与学术 | GitHub, README, Release, 官方文档, LLM 研究档案 | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-2zjxisye?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
 | [AI 设计与视觉创意开源项目案例](case-a0zhgu7r.md) | 围绕AI 设计与视觉创意的开源项目、落地路径与风险边界的长期案例导航。 | 艺术设计与创意 | GitHub, README, Release, 官方文档, LLM 研究档案 | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-a0zhgu7r?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
 | [AI 基础设施与开源生态开源项目案例](case-2l7slam9.md) | 围绕AI 基础设施与开源生态的开源项目、落地路径与风险边界的长期案例导航。 | 研发与 IT | GitHub, README, Release, 官方文档, LLM 研究档案 | 入门 | [完整案例](https://agentcaseshare.cn/tasks/case-2l7slam9?utm_source=github&utm_medium=repository&utm_campaign=case-directory) |
