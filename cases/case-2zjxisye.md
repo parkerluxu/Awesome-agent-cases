@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-2zjxisye"
 category: "科研与学术"
 difficulty: "BEGINNER"
 author: "acs-admin"
-updated_at: "2026-11-16T15:21:28.852Z"
+updated_at: "2026-12-28T14:56:36.526Z"
 tags: []
 ---
 
@@ -43,20 +43,23 @@ tags: []
 | 工具与技术栈 | GitHub, README, Release, 官方文档, LLM 研究档案 |
 | 标签 | - |
 | 案例 ID | `case-2zjxisye` |
-| 最后更新 | 2026-11-16 |
+| 最后更新 | 2026-12-28 |
 
 ## 关联资源
 
 - [AI 社会科学研究开源项目案例](https://agentcaseshare.cn/articles/case-ai-social-science-overview)
-- [AI 社会科学研究开源项目汇总](https://agentcaseshare.cn/articles/case-ai-social-science-2026-10-26-projects)
 - [AI 社会科学研究开源项目汇总](https://agentcaseshare.cn/articles/case-ai-social-science-2026-11-16-projects)
+- [AI 社会科学研究开源项目汇总](https://agentcaseshare.cn/articles/case-ai-social-science-2026-12-28-projects)
+- [AI 社会科学研究开源项目汇总](https://agentcaseshare.cn/articles/case-ai-social-science-2026-10-26-projects)
 - [AI 社会科学研究开源项目汇总](https://agentcaseshare.cn/articles/case-ai-social-science-2026-09-14-projects)
-- [expectedparrot/edsl：面向计算社会科学的 AI 调查 DSL](https://agentcaseshare.cn/articles/case-ai-social-science-2026-10-26-expectedparrot-edsl)
 - [nixtla/nixtla：AI 社会科学研究中的时间序列预测与异常检测案例](https://agentcaseshare.cn/articles/case-ai-social-science-2026-09-14-nixtla-nixtla)
+- [expectedparrot/edsl：面向计算社会科学的 AI 调查 DSL](https://agentcaseshare.cn/articles/case-ai-social-science-2026-10-26-expectedparrot-edsl)
 - [brycewang-stanford/auto-empirical-research-skills：社会科学实证研究的 AI Agent 技能库案例](https://agentcaseshare.cn/articles/case-ai-social-science-2026-11-16-brycewang-stanford-auto-empirical-research-ski)
+- [reacher-z/awesome-cua：计算机使用智能体资源目录案例](https://agentcaseshare.cn/articles/case-ai-social-science-2026-12-28-reacher-z-awesome-cua)
 - [microsoft/responsible-ai-toolbox：面向模型评估的负责任 AI 工具套件案例](https://agentcaseshare.cn/articles/case-ai-social-science-2026-11-16-microsoft-responsible-ai-toolbox)
 - [TradingAgents-AShare：多智能体 A 股投研系统的适用边界与试点判断](https://agentcaseshare.cn/articles/case-ai-social-science-2026-09-14-kylinmountain-tradingagents-ashare)
 - [pku-yuangroup/openai4s：面向科研的混合智能体试点评估](https://agentcaseshare.cn/articles/case-ai-social-science-2026-10-26-pku-yuangroup-openai4s)
+- [henrydaum/second-brain：自托管 AI agent 框架案例](https://agentcaseshare.cn/articles/case-ai-social-science-2026-12-28-henrydaum-second-brain)
 
 ---
 
