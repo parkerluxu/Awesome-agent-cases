@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-cphk41mh"
 category: "艺术设计与创意"
 difficulty: "BEGINNER"
 author: "acs-admin"
-updated_at: "2026-12-09T14:32:01.957Z"
+updated_at: "2026-12-30T15:20:22.176Z"
 tags: []
 ---
 
@@ -43,22 +43,25 @@ tags: []
 | 工具与技术栈 | GitHub, README, Release, 官方文档, LLM 研究档案 |
 | 标签 | - |
 | 案例 ID | `case-cphk41mh` |
-| 最后更新 | 2026-12-09 |
+| 最后更新 | 2026-12-30 |
 
 ## 关联资源
 
 - [AI 音乐与声音创作开源项目案例](https://agentcaseshare.cn/articles/case-ai-music-overview)
-- [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-08-28-projects)
 - [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-09-16-projects)
 - [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-10-28-projects)
 - [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-12-09-projects)
+- [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-08-28-projects)
+- [AI 音乐与声音创作开源项目汇总](https://agentcaseshare.cn/articles/case-ai-music-2026-12-30-projects)
 - [binwang28/audio-ai-hub：音频 AI 研究资源聚合与选型入口](https://agentcaseshare.cn/articles/case-ai-music-2026-10-28-binwang28-audio-ai-hub)
+- [eudk/awesome-ai-tools：AI 音乐工具目录的初筛价值](https://agentcaseshare.cn/articles/case-ai-music-2026-12-30-eudk-awesome-ai-tools)
+- [MOSS-TTS：开源语音合成家族的中文长文与克隆验证](https://agentcaseshare.cn/articles/case-ai-music-2026-08-28-openmoss-moss-tts)
 - [deepset-ai/haystack：面向生产级 LLM 应用的开源编排框架](https://agentcaseshare.cn/articles/case-ai-music-2026-12-09-deepset-ai-haystack)
 - [multimodal-art-projection/yue：先写符号乐谱再渲染完整歌曲的 AI 音乐项目](https://agentcaseshare.cn/articles/case-ai-music-2026-09-16-multimodal-art-projection-yue)
-- [MOSS-TTS：开源语音合成家族的中文长文与克隆验证](https://agentcaseshare.cn/articles/case-ai-music-2026-08-28-openmoss-moss-tts)
 - [wildminder/awesome-ai-voice：开源语音与音乐模型选型清单](https://agentcaseshare.cn/articles/case-ai-music-2026-12-09-wildminder-awesome-ai-voice)
-- [jd-opensource/joyai-echo：长时音视频生成双项目非商业试用决策案例](https://agentcaseshare.cn/articles/case-ai-music-2026-09-16-jd-opensource-joyai-echo)
+- [datatalksclub/production-ai-agents-for-media-generation：媒体生成 Agent 课程仓库评估](https://agentcaseshare.cn/articles/case-ai-music-2026-12-30-datatalksclub-production-ai-agents-for-media-generation)
 - [tetherto/qvac：本地优先 AI SDK 的音乐生成能力评估](https://agentcaseshare.cn/articles/case-ai-music-2026-10-28-tetherto-qvac)
+- [jd-opensource/joyai-echo：长时音视频生成双项目非商业试用决策案例](https://agentcaseshare.cn/articles/case-ai-music-2026-09-16-jd-opensource-joyai-echo)
 - [0xshug0/audio.cpp：纯 C++ 音频模型推理引擎的本地化实践](https://agentcaseshare.cn/articles/case-ai-music-2026-08-28-0xshug0-audio-cpp)
 
 ---
