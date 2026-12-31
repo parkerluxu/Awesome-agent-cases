@@ -5,7 +5,7 @@ canonical_url: "https://agentcaseshare.cn/tasks/case-bfee784d"
 category: "软件与互联网"
 difficulty: "INTERMEDIATE"
 author: "CiXde"
-updated_at: "2026-12-30T11:49:12.065Z"
+updated_at: "2026-12-31T13:36:13.024Z"
 tags:
   - "小红书"
   - "AI Agent"
@@ -55,7 +55,7 @@ tags:
 | 工具与技术栈 | Hermes Agent, 无头Chrome+CDP, ffmpeg, Python(websockets/PIL/numpy), Nextcloud WebDAV, cron定时任务 |
 | 标签 | 小红书、AI Agent、自动化、内容运营、无头浏览器、视频剪辑 |
 | 案例 ID | `case-bfee784d` |
-| 最后更新 | 2026-12-30 |
+| 最后更新 | 2026-12-31 |
 
 ## 关联资源
 
